@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/_Menu.unity
+    guid: 2cda990e2423bbf4892e6590ba056729
+  - enabled: 1
+    path: Assets/Scenes/AnIntro1.unity
+    guid: 17418057be9d9a44ca344f98a64d9449
+  - enabled: 1
+    path: Assets/Scenes/AnIntro.unity
+    guid: 704c623513346d54c99391fb13cefb4a
+  - enabled: 1
+    path: Assets/Scenes/Q1.unity
+    guid: 6522e329528f3334b9e82c60f079db89
+  - enabled: 1
+    path: Assets/Scenes/EasyLevel.unity
+    guid: 1bbfb5b601884b545b604ccbcc59896a
+  - enabled: 1
+    path: Assets/Scenes/HardLevel.unity
+    guid: 79f9de70bb088124fb064f947fc30874
+  - enabled: 1
+    path: Assets/Scenes/Settings.unity
+    guid: c9a4e96fd5a478845a6caa79401fbd5e
+  - enabled: 1
+    path: Assets/Scenes/runner.unity
+    guid: d221daa9b0f7d24449e89469a0974f38
+  - enabled: 1
+    path: Assets/Scenes/Q2.unity
+    guid: d8882b0bc1276004a9297bc818dd8148
+  - enabled: 1
+    path: Assets/Scenes/HardLvl.unity
+    guid: 1b86ef9420d572b48bf307c27c5baf03
+  - enabled: 1
+    path: Assets/Scenes/EasyQuiz.unity
+    guid: b6bbcd15f2c762b439cc6965b82f9c78
+  - enabled: 1
+    path: Assets/Scenes/HardQuiz.unity
+    guid: 12328e359ab43a74180a7f2522f918e1
+  - enabled: 1
+    path: Assets/Scenes/InHome.unity
+    guid: e48ba2937b92f034bbd25ee272bc396b
+  - enabled: 1
+    path: Assets/Scenes/Shooter.unity
+    guid: 710207a0aa975434eb1722a0734a6b06
+  - enabled: 1
+    path: Assets/Scenes/Corridor.unity
+    guid: b8779a7d1473b354da4ff2cdb70ee187
+  - enabled: 1
+    path: Assets/Scenes/Quiz.unity
+    guid: c45975f95996fb94fa332d02474735d3
+  - enabled: 1
+    path: Assets/Scenes/Quiz2.unity
+    guid: 67a069f9444596c4080013339abccb0d
+  - enabled: 1
+    path: Assets/Scenes/urok.unity
+    guid: fe295020882434d4a859ed08add79665
+  - enabled: 1
+    path: Assets/Scenes/AfterCorridor.unity
+    guid: e6a8fc1c3d3526145ba17e27003480ba
+  - enabled: 1
+    path: Assets/Scenes/HappyEnd.unity
+    guid: 4453281ff8687af4a83dc78b01144c86
+  - enabled: 1
+    path: Assets/Scenes/BadEnd.unity
+    guid: 86198e02ed76ff94691de21dbed6d117
+  - enabled: 1
+    path: Assets/Scenes/Titre.unity
+    guid: 7592779cf9ef89445abcfb80a283e488
+  m_configObjects: {}
